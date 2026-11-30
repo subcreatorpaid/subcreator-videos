@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-29 08:00",
+ "updated": "2026-11-30 08:00",
  "updated_by": "secretary",
  "today": [
   {
-   "task": "Open the Week of 23 Nov review doc (10 posts, 23-29 Nov; posts 1-9 are now due or overdue) and say 'approve the week' in a Claude session",
-   "link": "https://claude.ai/artifact/BEGh6CP2n6kMQ3TPU9K9sQ",
+   "task": "Open the Week of 30 Nov review doc (10 posts, 30 Nov - 6 Dec; last week's unposted drafts, re-dated and corrected) and say 'approve the week' in a Claude session",
+   "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
    "mins": 15
   },
   {
-   "task": "Fix the Sunday task's GitHub access (4th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the scheduled task there; also check the Gemini key/model access",
+   "task": "Fix the Sunday task's GitHub access (5th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
    "link": "https://claude.ai",
    "mins": 5
   },
   {
-   "task": "Check your email for Kit (in review 35 days; none found in the connected inbox) and tell me the result; if no reply, nudge their affiliate support",
+   "task": "Check your email for Kit (in review 36 days; none found in the connected inbox) and tell me the result; if no reply, nudge their affiliate support",
    "link": "https://kit.com/affiliate",
    "mins": 3
   }
@@ -30,24 +30,24 @@
    "since": "2026-10-26"
   },
   {
-   "what": "Which finished videos (001-036) to schedule, if any, besides the week of 23 Nov drafts. n05 (10 Nov) is the last video in Buffer",
+   "what": "Which finished videos (001-036) to schedule, if any, besides the week of 30 Nov drafts. n05 (10 Nov) is the last video in Buffer",
    "say": "schedule videos <numbers> from 11 Nov",
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 23 Nov: 10 posts (6 value, 3 tool, 1 proof), 23-29 Nov. Replaces the week of 16 Nov (dates passed, never approved)",
+   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved)",
    "say": "approve the week",
-   "since": "2026-11-22",
-   "link": "https://claude.ai/artifact/BEGh6CP2n6kMQ3TPU9K9sQ"
+   "since": "2026-11-29",
+   "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
   }
  ],
  "alerts": [
   {
-   "text": "Sunday runs 8, 15 and 22 Nov could not push to GitHub (repo not in the scheduled task's authorised repositories). The 22 Nov plan, research and review were recovered by the 23 Nov run from the live dashboard (week plan, alerts); full scripts and research live only in the review doc.",
+   "text": "Sunday runs 8, 15, 22 and 29 Nov could not push to GitHub (repo not in the scheduled task's authorised repositories). The 29 Nov plan was recovered by the 30 Nov run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7.",
    "since": "2026-11-08"
   },
   {
-   "text": "Fact change: YouTube raises the full YPP bar from 1 Feb 2027 (1,000 subs + 8,000 hours or 20M Shorts views; Shorts ad share pauses under 10M Shorts views in 90 days; 500-sub tier unchanged). Source TechTimes 11 Aug 2026; confirm on the YouTube blog. Post 1 of the week covers it. Official YouTube blog post exists (blog.youtube, YPP updates 2027); confirm figures there when refreshing.",
+   "text": "Fact change: YouTube from 1 Feb 2027 (official blog, opened 29 Nov): new YPP applicants need 8,000 watch hours (12 months) or 20M Shorts views (90 days); existing partners unaffected; Shorts ad share needs 10M Shorts views in 90 days; fan-funding and Shopping thresholds unchanged. No 31 Jan deadline in the blog. Post 1 covers it.",
    "since": "2026-11-22"
   },
   {
@@ -55,15 +55,15 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov; week of 23 Nov posts 1-10 (23-29 Nov) are all due or overdue. Guard passed 28 Nov. Say \"approve the week\" to render and schedule.",
+   "text": "Nothing is scheduled after 10 Nov (3 weeks without posts). Week of 30 Nov drafts are ready; say \"approve the week\" to render and schedule. Guard passed 29 Nov.",
    "since": "2026-11-11"
   },
   {
-   "text": "Stream facts: all 15 stream files are now 34-35 days old (guard warns, strict still passes with 0 errors). Needs a facts refresh run.",
+   "text": "Stream facts: all 16 stream files are 35-36 days old (guard warns, strict passes with 0 errors). Needs a facts refresh run before renders.",
    "since": "2026-11-23"
   },
   {
-   "text": "Gemini scan failed 31 days running (latest failed run 28 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46157817271). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (29 Nov: nothing new beyond the Aug YPP change).",
+   "text": "Gemini scan failed 32 days running (latest failed run 29 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46276244882). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (30 Nov: nothing new beyond the Aug YPP change).",
    "since": "2026-10-30"
   },
   {
@@ -71,11 +71,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Monthly report: October income $0, costs $0 known. Followers IG+TT 0 vs ~780 pace (behind; need ~860/week now). Nov plan: brain/research/2026-11-plan.md",
+   "text": "Monthly report: October income $0, costs $0 known. Followers IG+TT 0 vs ~780 pace (behind; need ~1,300/week now). Nov plan: brain/research/2026-11-plan.md",
    "since": "2026-11-01"
   },
   {
-   "text": "Last week's numbers: no data (nothing posted 16-22 Nov; stats workflow has no API keys; vidIQ 0 credits until 30 Nov and reads another channel).",
+   "text": "Last week's numbers: no data (nothing posted 23-29 Nov; stats workflow has no API keys; vidIQ credits reset 30 Nov).",
    "since": "2026-11-08"
   },
   {
@@ -117,7 +117,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 35 days: check email)",
+   "status": "in review (since 25 Oct, 36 days: check email)",
    "earns": "50% for 12 months"
   },
   {
@@ -134,17 +134,17 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
  },
  "last_week": {
-  "summary": "Week of 16 Nov: no data. 0 of 10 posts published (week never approved; last post in Buffer n05 on 10 Nov). Followers IG+TT no new reading; needed pace now ~860/week. Email list 1, earned $0, costs $0 known. Review: brain/research/2026-11-22-review.md (only in the 22 Nov run, not pushed)",
+  "summary": "Week of 23 Nov: no data. 0 of 10 posts published (week never approved; last post n05 on 10 Nov). Followers IG+TT: no new reading; needed pace now ~1,300/week. Email list 1, earned $0, costs $0 known. Review: brain/research/2026-11-29-review.md (only in the 29 Nov run, not pushed)",
   "suggestions": [
-   "secretary/owner: one 'approve the week' for 23-29 Nov unlocks 10 posts",
+   "secretary/owner: one 'approve the week' for 30 Nov - 6 Dec unlocks 10 posts",
    "owner: give the Sunday task repo push access and connect the stats keys (YT_API_KEY, IG_TOKEN, CF_API_TOKEN) so weekly numbers are real",
-   "publisher: pin /go/opusclip on post 1 (YouTube Feb 2027 change)"
+   "researcher: facts refresh of the 16 stream files before Stage B renders"
   ]
  },
  "money": {

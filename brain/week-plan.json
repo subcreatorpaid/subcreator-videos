@@ -1,16 +1,16 @@
 {
- "week_of": "2026-11-23",
- "review_doc": "https://claude.ai/artifact/BEGh6CP2n6kMQ3TPU9K9sQ",
+ "week_of": "2026-11-30",
+ "review_doc": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
  "status": "drafted",
  "status_flow": "drafted -> approved -> rendered -> checked -> scheduled -> posted",
  "notes": [
-  "Week of 23 Nov: planned by the Sunday run 22 Nov (could not push; 4th time). Titles/days/types/affiliates re-applied from the live Control Room by the 23 Nov secretary run; scripts and captions are in the review doc https://claude.ai/artifact/BEGh6CP2n6kMQ3TPU9K9sQ. Slugs filled by the creator after 'approve the week'.",
-  "Week of 16 Nov retired (dates passed unapproved). Weeks of 2, 9 and 16 Nov are in git history."
+  "Week of 30 Nov: planned by the Sunday run 29 Nov (could not push; 5th time). Re-applied from the live Control Room by the 30 Nov secretary run; scripts and captions are in the review doc https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7. Post 1 corrected from the official YouTube blog. Slugs filled by the creator after 'approve the week'.",
+  "Week of 23 Nov retired (dates passed unapproved). Earlier weeks are in git history."
  ],
  "posts": [
   {
    "n": 1,
-   "day": "2026-11-23",
+   "day": "2026-11-30",
    "type": "value",
    "title": "YouTube Doubles The Monetisation Bar In February",
    "affiliate": "opusclip",
@@ -19,7 +19,7 @@
   },
   {
    "n": 2,
-   "day": "2026-11-23",
+   "day": "2026-11-30",
    "type": "tool",
    "title": "The $0 Way To Turn One Podcast Into 10 Shorts",
    "affiliate": "opusclip",
@@ -28,7 +28,7 @@
   },
   {
    "n": 3,
-   "day": "2026-11-24",
+   "day": "2026-12-01",
    "type": "value",
    "title": "5 Ways Accounts Under 2,000 Followers Get Paid",
    "affiliate": "beehiiv",
@@ -37,7 +37,7 @@
   },
   {
    "n": 4,
-   "day": "2026-11-25",
+   "day": "2026-12-02",
    "type": "value",
    "title": "Patreon On iPhone Can Cost Your Fans 43% More",
    "affiliate": "beehiiv",
@@ -46,7 +46,7 @@
   },
   {
    "n": 5,
-   "day": "2026-11-25",
+   "day": "2026-12-02",
    "type": "tool",
    "title": "Skool's $9 Plan Costs More Than $9. Here's When",
    "affiliate": "skool",
@@ -55,7 +55,7 @@
   },
   {
    "n": 6,
-   "day": "2026-11-26",
+   "day": "2026-12-03",
    "type": "value",
    "title": "Are You Giving Brands Your Video Twice For Free?",
    "affiliate": "opusclip",
@@ -64,7 +64,7 @@
   },
   {
    "n": 7,
-   "day": "2026-11-27",
+   "day": "2026-12-04",
    "type": "value",
    "title": "Ko-fi Takes 0% Of Tips. Here's Where It Takes 5%",
    "affiliate": "skool",
@@ -73,7 +73,7 @@
   },
   {
    "n": 8,
-   "day": "2026-11-27",
+   "day": "2026-12-04",
    "type": "tool",
    "title": "The Free AI Voice Plan Has A Catch For Creators",
    "affiliate": "elevenlabs",
@@ -82,7 +82,7 @@
   },
   {
    "n": 9,
-   "day": "2026-11-28",
+   "day": "2026-12-05",
    "type": "value",
    "title": "YouTube Is Testing $20 Payouts (Not $100)",
    "affiliate": "opusclip",
@@ -91,9 +91,9 @@
   },
   {
    "n": 10,
-   "day": "2026-11-29",
+   "day": "2026-12-06",
    "type": "proof",
-   "title": "5 Weeks In: Our Real Numbers, Still $0",
+   "title": "6 Weeks In: Our Real Numbers, Still $0",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
