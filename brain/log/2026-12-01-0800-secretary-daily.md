@@ -1,0 +1,1 @@
+2026-12-01 08:00 | secretary | daily run: guard ok 30 Nov, Gemini still failing (33 days), web scan nothing new, status + dashboard refreshed | owner: approve the week (posts 1-2 already missed), fix Sunday task repo access, check Kit email

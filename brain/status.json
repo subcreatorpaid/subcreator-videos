@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 08:00",
+ "updated": "2026-12-01 08:00",
  "updated_by": "secretary",
  "today": [
   {
@@ -13,7 +13,7 @@
    "mins": 5
   },
   {
-   "task": "Check your email for Kit (in review 36 days; none found in the connected inbox) and tell me the result; if no reply, nudge their affiliate support",
+   "task": "Check your email for Kit (in review 37 days; none found in the connected inbox) and tell me the result; if no reply, nudge their affiliate support",
    "link": "https://kit.com/affiliate",
    "mins": 3
   }
@@ -35,7 +35,7 @@
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved)",
+   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved). Posts 1-2 (30 Nov) are already missed; post 3 is due today. Dates will be re-spread on approval",
    "say": "approve the week",
    "since": "2026-11-29",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
@@ -55,15 +55,15 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (3 weeks without posts). Week of 30 Nov drafts are ready; say \"approve the week\" to render and schedule. Guard passed 29 Nov.",
+   "text": "Nothing is scheduled after 10 Nov (3 weeks without posts). Week of 30 Nov drafts are ready; say \"approve the week\" to render and schedule. Guard passed 30 Nov (run 46497263222).",
    "since": "2026-11-11"
   },
   {
-   "text": "Stream facts: all 16 stream files are 35-36 days old (guard warns, strict passes with 0 errors). Needs a facts refresh run before renders.",
+   "text": "Stream facts: all 16 stream files are 36-37 days old (guard warns, strict passes with 0 errors). Needs a facts refresh run before renders.",
    "since": "2026-11-23"
   },
   {
-   "text": "Gemini scan failed 32 days running (latest failed run 29 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46276244882). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (30 Nov: nothing new beyond the Aug YPP change).",
+   "text": "Gemini scan failed 33 days running (latest failed run 30 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46483711290). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (1 Dec: nothing new in covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -85,6 +85,10 @@
   {
    "text": "v101 YouTube title starts with the word 'Title:'; remove it in YouTube Studio (2 min).",
    "since": "2026-11-01"
+  },
+  {
+   "text": "1 Dec: monthly CFO report for November is due (money role); not run in the daily run. Kit status 37 days in review.",
+   "since": "2026-12-01"
   }
  ],
  "pipeline": {
@@ -134,7 +138,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
