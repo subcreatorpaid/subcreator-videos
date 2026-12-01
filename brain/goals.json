@@ -11,17 +11,18 @@
   },
   "note": "Numbers are entered by the researcher from Buffer/platform analytics or owner screenshots. Never estimate; leave null if unknown.",
   "latest": {
-    "date": "2026-11-30",
-    "instagram": 0,
-    "tiktok": 0,
-    "youtube": 0,
+    "date": "2026-12-01",
+    "instagram": 2,
+    "tiktok": 1,
+    "youtube": 1,
     "telegram": null,
     "email_subscribers": 1,
     "site_visitors_7d": 76,
     "affiliate_clicks_7d": null,
     "affiliate_signups_total": 0,
     "earned_usd_total": 0,
-    "site_note": "29 Oct 06:40 GMT: Cloudflare Web Analytics since launch: 76 visits / 84 page views (24h: 4 / 4, down 71%), 50 desktop / 26 mobile, US 56, AU 7, PK 6, CA 4; referrers direct 74, facebook.com 2; top pages / 71, /streams/ugc/ 6. D1: 1 real subscriber (har***, 28 Oct 03:00 GMT, may be the owner), 0 real comments. beehiiv not connected, so no welcome email is sent (guide is a download on the success screen)."
+    "site_note": "29 Oct 06:40 GMT: Cloudflare Web Analytics since launch: 76 visits / 84 page views (24h: 4 / 4, down 71%), 50 desktop / 26 mobile, US 56, AU 7, PK 6, CA 4; referrers direct 74, facebook.com 2; top pages / 71, /streams/ugc/ 6. D1: 1 real subscriber (har***, 28 Oct 03:00 GMT, may be the owner), 0 real comments. beehiiv not connected, so no welcome email is sent (guide is a download on the success screen).",
+    "followers_note": "1 Dec: public profile counts via vidIQ (IG 2 followers/14 posts; TikTok 1 follower/14 videos/2 likes; YouTube @subcreatorpaid 1 sub/304 views/13 videos). Email/site/clicks not re-read (no API keys)."
   },
   "history": [
     {
@@ -41,6 +42,17 @@
         "views": 0
       },
       "followers_gained": 0
+    },
+    {
+      "date": "2026-12-01",
+      "source": "vidIQ public profiles",
+      "instagram_followers": 2,
+      "tiktok_followers": 1,
+      "youtube": {
+        "subscribers": 1,
+        "views_total": 304,
+        "videos": 13
+      }
     }
   ]
 }

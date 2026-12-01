@@ -4,7 +4,7 @@
   "one_liner": "Make a template once and sell it as an instant download again and again.",
   "followers": "None. Buyers find you through Etsy search.",
   "pay": "On a $10 sale you keep about $8.60 after Etsy's main fees (US).",
-  "pay_source": "https://checkoutpage.com/blog/etsy-fees",
+  "pay_source": "https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics",
   "steps": [
     "Pick one narrow template type (planner, rate card, resume).",
     "Make it in Canva or Google Slides and export a download file.",
@@ -23,12 +23,16 @@
   ],
   "sources": [
     [
-      "Checkout Page: Etsy fees 2026",
-      "https://checkoutpage.com/blog/etsy-fees"
+      "Etsy Help: fee basics",
+      "https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics"
+    ],
+    [
+      "Etsy Help: payment processing fees",
+      "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy"
     ]
   ],
   "video": "list01_3ways_under1k",
-  "checked": "2026-10-25",
+  "checked": "2026-12-01",
   "category": "Digital products",
   "cat": "prod",
   "pay_short": "~$8.60",

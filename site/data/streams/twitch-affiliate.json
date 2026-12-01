@@ -2,16 +2,16 @@
   "slug": "twitch-affiliate",
   "title": "Twitch Affiliate",
   "one_liner": "Stream live and earn from subs and Bits once you reach the affiliate bar.",
-  "followers": "50 followers, plus 500 minutes, 7 stream days and an average of 3 viewers in 30 days.",
-  "pay": "Subscriptions and Bits; Twitch publishes no fixed amount per viewer.",
-  "pay_source": "https://www.tomsguide.com/us/how-to-become-twitch-affiliate-requirements,news-30486.html",
+  "followers": "25 followers, plus 4 hours streamed on 4 different days, with at least 3 average viewers on 4 different days (Twitch, 2026).",
+  "pay": "Subscriptions and Bits; Twitch publishes no fixed amount per viewer. Since 2026 eligible streamers can switch on subs and Bits early, but you need Affiliate to get paid out.",
+  "pay_source": "https://blog.twitch.tv/en/2026/05/13/monetization-for-all/",
   "steps": [
-    "Stream at fixed times every week.",
+    "Stream at fixed times on at least 4 days.",
     "Record every stream and clip the best minute.",
     "Post clips on TikTok and Shorts.",
-    "Accept the affiliate invite when it arrives."
+    "Accept the Affiliate invite when it arrives."
   ],
-  "catch": "The average 3 viewers is the hard part; check Twitch's own page, since rules change.",
+  "catch": "3 viewers on 4 days is the hard part; Twitch tracks it in the Creator Dashboard (Path to Affiliate), so check the exact window there.",
   "great_for": [
     "Gaming",
     "Art",
@@ -22,15 +22,15 @@
   ],
   "sources": [
     [
-      "Tom's Guide: Twitch Affiliate requirements",
-      "https://www.tomsguide.com/us/how-to-become-twitch-affiliate-requirements,news-30486.html"
+      "Twitch Blog: Monetization for all (2026, new Affiliate criteria)",
+      "https://blog.twitch.tv/en/2026/05/13/monetization-for-all/"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Platform payouts",
   "cat": "plat",
-  "pay_short": "50",
+  "pay_short": "25",
   "pay_unit": "followers to start",
   "start": "Fixed stream times",
   "letter": "T",
@@ -42,8 +42,8 @@
     "platform_bonus": [
       "yt"
     ],
-    "min_followers": 50,
-    "first_step": "Pick 3 fixed stream times this week and clip each stream."
+    "min_followers": 25,
+    "first_step": "Pick 4 fixed stream days this week and clip each stream."
   },
   "step_labels": [
     "Schedule",

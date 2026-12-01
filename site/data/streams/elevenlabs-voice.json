@@ -4,7 +4,7 @@
   "one_liner": "Share a professional clone of your voice and earn when paid users use it.",
   "followers": "None. Needs a Professional Voice Clone (Creator plan or higher).",
   "pay": "Paid only when paid users use your voice; Stripe payout, usually from $10; about 60 countries; W-8/W-9 needed.",
-  "pay_source": "https://elevenlabs.io/docs/eleven-creative/voices/payouts",
+  "pay_source": "https://elevenlabs.io/docs/product/voices/voice-library/payouts",
   "steps": [
     "Get the Creator plan.",
     "Record clean audio and make a Professional Voice Clone.",
@@ -23,7 +23,7 @@
   "sources": [
     [
       "ElevenLabs docs: Voice Library payouts",
-      "https://elevenlabs.io/docs/eleven-creative/voices/payouts"
+      "https://elevenlabs.io/docs/product/voices/voice-library/payouts"
     ],
     [
       "ElevenLabs: $22M earned by voice creators (May 2026)",
@@ -31,7 +31,7 @@
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Digital products",
   "cat": "prod",
   "pay_short": "$10",

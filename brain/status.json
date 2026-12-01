@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 08:00",
- "updated_by": "secretary",
+ "updated": "2026-12-01 10:30",
+ "updated_by": "monthly run (money, researcher, strategist, secretary)",
  "today": [
   {
    "task": "Open the Week of 30 Nov review doc (10 posts, 30 Nov - 6 Dec; last week's unposted drafts, re-dated and corrected) and say 'approve the week' in a Claude session",
@@ -8,14 +8,14 @@
    "mins": 15
   },
   {
-   "task": "Fix the Sunday task's GitHub access (5th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
-   "link": "https://claude.ai",
+   "task": "Read the monthly report (November: $0 earned, 3 followers on IG+TikTok, 5 money moves incl. 5-min bio-link fix on Instagram and TikTok)",
+   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md",
    "mins": 5
   },
   {
-   "task": "Check your email for Kit (in review 37 days; none found in the connected inbox) and tell me the result; if no reply, nudge their affiliate support",
-   "link": "https://kit.com/affiliate",
-   "mins": 3
+   "task": "Fix the Sunday task's GitHub access (5th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
+   "link": "https://claude.ai",
+   "mins": 5
   }
  ],
  "approvals": [
@@ -39,9 +39,29 @@
    "say": "approve the week",
    "since": "2026-11-29",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
+  },
+  {
+   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 37 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
+   "say": "Kit approved, link is <your link> / Kit rejected",
+   "since": "2026-12-01",
+   "link": "https://kit.com/affiliate"
+  },
+  {
+   "what": "Profiles: set the Instagram and TikTok bio link to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' from the Instagram bio (the guide is live)",
+   "say": "bios fixed",
+   "since": "2026-12-01"
   }
  ],
  "alerts": [
+  {
+   "text": "Monthly report (1 Dec): November income $0 (no tool video posted), costs $0 known. Followers IG 2 + TikTok 1 = 3 vs ~4,120 pace; need ~1,320/week now. CFO: brain/research/2026-12-cfo.md, December plan: brain/research/2026-12-plan.md",
+   "since": "2026-12-01",
+   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md"
+  },
+  {
+   "text": "Facts refreshed 1 Dec: all 16 streams + 15 programs checked on official pages (next due 31 Dec). Changes: Twitch Affiliate 25 followers (was 50), beehiiv plans renamed (Free/Lite/Pro; paid recommendations need a paid plan), Billo pays weekly via Stripe, Kit +10% lifetime after 10 referrals/yr, ElevenLabs 11% on Business plans, Patreon iOS +43% confirmed, TikTok Shop under 5k = pilot.",
+   "since": "2026-12-01"
+  },
   {
    "text": "Sunday runs 8, 15, 22 and 29 Nov could not push to GitHub (repo not in the scheduled task's authorised repositories). The 29 Nov plan was recovered by the 30 Nov run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7.",
    "since": "2026-11-08"
@@ -59,20 +79,12 @@
    "since": "2026-11-11"
   },
   {
-   "text": "Stream facts: all 16 stream files are 36-37 days old (guard warns, strict passes with 0 errors). Needs a facts refresh run before renders.",
-   "since": "2026-11-23"
-  },
-  {
    "text": "Gemini scan failed 33 days running (latest failed run 30 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46483711290). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (1 Dec: nothing new in covered programs).",
    "since": "2026-10-30"
   },
   {
    "text": "Website health failed once on 22 Nov (phone speed 57, minimum 60); passed since, incl. 25 Nov guard. Watching.",
    "since": "2026-11-22"
-  },
-  {
-   "text": "Monthly report: October income $0, costs $0 known. Followers IG+TT 0 vs ~780 pace (behind; need ~1,300/week now). Nov plan: brain/research/2026-11-plan.md",
-   "since": "2026-11-01"
   },
   {
    "text": "Last week's numbers: no data (nothing posted 23-29 Nov; stats workflow has no API keys; vidIQ credits reset 30 Nov).",
@@ -87,7 +99,7 @@
    "since": "2026-11-01"
   },
   {
-   "text": "1 Dec: monthly CFO report for November is due (money role); not run in the daily run. Kit status 37 days in review.",
+   "text": "vidIQ: connected YouTube channel is 'The History Invoice', not @subcreatorpaid; Instagram/TikTok not connected; plan now 150 credits/cycle (was 2,000), resets 30 Dec. Reconnect to get private stats.",
    "since": "2026-12-01"
   }
  ],
@@ -112,7 +124,7 @@
   {
    "id": "elevenlabs",
    "status": "live",
-   "earns": "22% for 12 months"
+   "earns": "22% for 12 months (11% Business)"
   },
   {
    "id": "skool",
@@ -121,8 +133,8 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 36 days: check email)",
-   "earns": "50% for 12 months"
+   "status": "in review (since 25 Oct, 37 days: check email)",
+   "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
    "id": "fiverr",
@@ -132,7 +144,7 @@
   {
    "id": "stan",
    "status": "later",
-   "earns": "~20% recurring"
+   "earns": "20% recurring (official)"
   }
  ],
  "website": {
@@ -152,12 +164,12 @@
   ]
  },
  "money": {
-  "month": "2026-10",
+  "month": "2026-11",
   "earned_month_usd": 0,
   "pending_usd": 0,
   "costs_month_usd": 0,
   "earned_total_usd": 0,
-  "report": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-11-cfo.md",
-  "note": "October: $0 from all sources (no affiliate video posted yet; clicks no data). Costs $0 known; vidIQ plan (2,000 credits/cycle) and domain price not recorded - owner to confirm."
+  "report": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md",
+  "note": "November: $0 from all sources (no tool video posted; last post 10 Nov). Costs $0 known; vidIQ (now 150 credits/cycle) and domain price not recorded - owner to confirm. Followers 1 Dec: IG 2, TikTok 1, YouTube 1."
  }
 }

@@ -11,7 +11,7 @@
       "free_plan": true,
       "for": "Start a free newsletter and later a paid one",
       "referral_url": "https://www.beehiiv.com/?via=subcreator-paid",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true,
       "perk": "14-day free trial + 20% off paid plans for 3 months through our link",
       "joined": "2026-10-25"
@@ -21,12 +21,12 @@
       "name": "Kit",
       "category": "Email list",
       "official_url": "https://kit.com",
-      "earns": "50% of their first 12 months",
-      "source": "https://convertkit.com/affiliate",
+      "earns": "50% of their first 12 months (+10% for as long as they stay once you refer 10+ paying customers in a year)",
+      "source": "https://kit.com/affiliate",
       "free_plan": true,
       "for": "Collect emails and send your free guide automatically",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true
     },
     {
@@ -34,42 +34,44 @@
       "name": "Stan Store",
       "category": "Link-in-bio store",
       "official_url": "https://stan.store",
-      "earns": "20% recurring (third-party source; confirm on joining)",
-      "source": "https://schoolmaker.com/blog/stan-store-affiliate-program",
+      "earns": "20% of their Stan subscription for as long as they stay (starts after their 14-day free trial)",
+      "source": "https://help.stan.store/article/89-referral-program-overview",
       "free_plan": false,
       "for": "Sell guides, templates and calls from your bio link",
       "referral_url": "",
-      "checked": "2026-10-25",
-      "pays_you": true
+      "checked": "2026-12-01",
+      "pays_you": true,
+      "rules": "You need an active Stan subscription to get paid; no paid ads."
     },
     {
       "id": "skool",
       "name": "Skool",
       "category": "Paid community",
       "official_url": "https://www.skool.com",
-      "earns": "40% of their Skool fee for as long as they stay (when they create a community)",
-      "source": "https://www.skool.com/settings?t=referrals",
+      "earns": "40% of their Skool fee for as long as they stay (when they create a group)",
+      "source": "https://www.skool.com/affiliate-program",
       "free_plan": false,
       "for": "Run a paid community or course",
       "referral_url": "https://www.skool.com/signup?ref=d64faf256fad464bb917b051c1005398",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true,
-      "joined": "2026-10-25"
+      "joined": "2026-10-25",
+      "rules": "No ads using the Skool keyword; no self-referrals."
     },
     {
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "category": "AI voice",
       "official_url": "https://elevenlabs.io",
-      "earns": "22% of their payments for 12 months",
-      "source": "https://elevenlabs.io/affiliate",
+      "earns": "22% of their payments for 12 months (11% on Business plans)",
+      "source": "https://elevenlabs.io/affiliates/terms",
       "free_plan": true,
       "for": "AI voiceovers and dubbing",
       "referral_url": "https://try.elevenlabs.io/zz6cc2ygc3wq",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true,
       "joined": "2026-10-25",
-      "rules": "No paid search ads on ElevenLabs brand terms (account cancellation)."
+      "rules": "No paid ads on ElevenLabs brand terms (can lose the account and unpaid commissions)."
     },
     {
       "id": "opusclip",
@@ -81,7 +83,7 @@
       "free_plan": true,
       "for": "Turn long videos into Shorts",
       "referral_url": "https://opus.pro/?via=hammad",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true,
       "joined": "2026-10-25"
     },
@@ -95,7 +97,7 @@
       "free_plan": true,
       "for": "Earn from product recommendations",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true
     },
     {
@@ -108,7 +110,7 @@
       "free_plan": true,
       "for": "Print-on-demand merch with no stock",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true
     },
     {
@@ -121,7 +123,7 @@
       "free_plan": true,
       "for": "Hire help or sell services",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": true
     },
     {
@@ -134,8 +136,9 @@
       "free_plan": false,
       "for": "Copyright-safe music for videos",
       "referral_url": "",
-      "checked": "2026-10-25",
-      "pays_you": true
+      "checked": "2026-12-01",
+      "pays_you": true,
+      "perk": "30-day free trial through a referral link"
     },
     {
       "id": "amazon-associates",
@@ -147,7 +150,7 @@
       "free_plan": true,
       "for": "Earn a cut of product sales",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": false
     },
     {
@@ -160,7 +163,7 @@
       "free_plan": true,
       "for": "Paid UGC briefs from brands (needs 1,000+ Instagram followers)",
       "referral_url": "",
-      "checked": "2026-10-26",
+      "checked": "2026-12-01",
       "pays_you": false,
       "requires": "1,000+ Instagram followers, 500 median TikTok views, 1%+ engagement, a UGC portfolio"
     },
@@ -174,7 +177,7 @@
       "free_plan": true,
       "for": "Sell templates and printables",
       "referral_url": "",
-      "checked": "2026-10-25",
+      "checked": "2026-12-01",
       "pays_you": false
     },
     {
@@ -183,13 +186,13 @@
       "category": "UGC marketplace",
       "official_url": "https://billo.app",
       "earns": "",
-      "source": "https://billo.app/blog/ugc-creator-jobs/",
+      "source": "https://billo.app/for-creators/",
       "free_plan": true,
       "for": "Paid UGC videos for brands, no follower minimum (US, UK, Canada)",
       "referral_url": "",
-      "checked": "2026-10-26",
+      "checked": "2026-12-01",
       "pays_you": false,
-      "requires": "No follower minimum; creators in the US, UK or Canada; paid every two weeks via PayPal"
+      "requires": "No follower minimum; 18+ and living in the US, UK or Canada; paid weekly to your bank via Stripe"
     },
     {
       "id": "joinbrands",
@@ -201,7 +204,7 @@
       "free_plan": true,
       "for": "Browse paid UGC jobs from brands, free to join",
       "referral_url": "",
-      "checked": "2026-10-26",
+      "checked": "2026-12-01",
       "pays_you": false,
       "requires": "Free sign-up; brands review your profile and portfolio; optional paid Creator PRO"
     }

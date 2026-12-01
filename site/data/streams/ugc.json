@@ -3,12 +3,12 @@
   "title": "UGC (user-generated content)",
   "one_liner": "Brands pay you to make videos they post on their own pages and ads.",
   "followers": "None. Brands judge your samples, not your follower count.",
-  "pay": "Beginners usually charge $50-$400 per video.",
-  "pay_source": "https://insense.pro/blog/ugc-creator-rates",
+  "pay": "Beginners typically charge $75-$150 per video (2026 rate guide cited by Billo; confirm on joining). JoinBrands lists video jobs from $60+.",
+  "pay_source": "https://billo.app/blog/ugc-rates/",
   "steps": [
     "Make 3 sample videos with your phone (unboxing, review, how-to).",
     "Put them in a simple portfolio or link-in-bio page.",
-    "Apply to briefs on UGC marketplaces with no follower minimum (Billo in the US, UK and Canada; JoinBrands), sell UGC as a Fiverr gig, or pitch brands directly. Insense opens up at 1,000+ Instagram followers.",
+    "Apply to briefs on UGC marketplaces with no follower minimum (Billo: US, UK, Canada; JoinBrands: US, UK, Canada, Australia, Germany; both 18+), sell UGC as a Fiverr gig, or pitch brands directly. Insense needs 1,000+ Instagram followers or 500+ median TikTok views.",
     "Agree price, usage rights and deadlines in writing, then deliver."
   ],
   "catch": "Brands want to see samples before they say yes, and rates vary a lot by niche and usage rights.",
@@ -25,28 +25,36 @@
   ],
   "sources": [
     [
-      "Insense: UGC creator rates (Sep 2026)",
-      "https://insense.pro/blog/ugc-creator-rates"
+      "Billo: UGC rates, what brands pay per video (Nov 2026)",
+      "https://billo.app/blog/ugc-rates/"
     ],
     [
-      "Billo: UGC creator jobs (no follower requirement)",
-      "https://billo.app/blog/ugc-creator-jobs/"
+      "Billo: for creators (no following needed; US, UK, Canada; 18+)",
+      "https://billo.app/for-creators/"
     ],
     [
-      "JoinBrands: creator getting started guide",
-      "https://help.joinbrands.com/en/articles/6462008-creator-getting-started-guide"
+      "Billo: getting started for new creators (Nov 2026)",
+      "https://billo.app/blog/getting-started-on-billo/"
     ],
     [
-      "Insense: for creators (follower requirements)",
-      "https://insense.pro/for-creators/en"
+      "JoinBrands: become a creator (countries, 18+, pay from $60+ per video)",
+      "https://joinbrands.com/creator/"
+    ],
+    [
+      "JoinBrands: supported creator countries",
+      "https://help.joinbrands.com/en/articles/7920858-creators-is-it-possible-to-join-from-a-different-country"
+    ],
+    [
+      "Insense: for creators (follower and view requirements)",
+      "https://insense.pro/for-creators"
     ]
   ],
   "video": "stream01_ugc",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Brand deals",
   "cat": "brand",
-  "pay_short": "$50–$400",
-  "pay_unit": "per video (beginners)",
+  "pay_short": "$75–$150",
+  "pay_unit": "per video (beginners, typical)",
   "start": "3 sample videos",
   "letter": "U",
   "match": {

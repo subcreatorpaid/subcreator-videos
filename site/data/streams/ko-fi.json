@@ -3,8 +3,8 @@
   "title": "Ko-fi (tips, commissions, shop)",
   "one_liner": "Fans tip you, buy custom work or digital items from one simple page.",
   "followers": "None.",
-  "pay": "You set the price. Ko-fi takes 0% on donations, 5% on shop, memberships and commissions on the free plan, 0% on Gold ($12/month); Stripe/PayPal fees apply.",
-  "pay_source": "https://schoolmaker.com/blog/ko-fi-pricing",
+  "pay": "You set the price. Ko-fi takes 0% on tips, 5% on shop, memberships and commissions on the free plan, 0% on Gold ($12/month); Stripe/PayPal fees apply.",
+  "pay_source": "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee",
   "steps": [
     "Make a free Ko-fi page.",
     "Turn on commissions or add one digital item.",
@@ -22,12 +22,16 @@
   ],
   "sources": [
     [
-      "SchoolMaker: Ko-fi pricing (Sep 2026)",
-      "https://schoolmaker.com/blog/ko-fi-pricing"
+      "Ko-fi Help: does Ko-fi take a fee?",
+      "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee"
+    ],
+    [
+      "Ko-fi Help: what is Ko-fi Gold?",
+      "https://help.ko-fi.com/hc/en-us/articles/360005506873-What-is-Ko-fi-Gold"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Fan support",
   "cat": "fans",
   "pay_short": "0–5%",

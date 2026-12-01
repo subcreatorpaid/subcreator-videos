@@ -3,8 +3,8 @@
   "title": "Substack paid newsletter",
   "one_liner": "Readers pay a monthly subscription for your writing.",
   "followers": "None.",
-  "pay": "You set the price; Substack takes 10% of paid subscriptions plus Stripe (about 2.9% + 30c).",
-  "pay_source": "https://schoolmaker.com/blog/substack-pricing",
+  "pay": "You set the price; Substack takes 10% of paid subscriptions, plus Stripe 2.9% + 30c per card payment and a 0.7% recurring billing fee.",
+  "pay_source": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
   "steps": [
     "Start free and post weekly.",
     "Grow free readers first.",
@@ -22,12 +22,16 @@
   ],
   "sources": [
     [
-      "SchoolMaker: Substack pricing (Sep 2026)",
-      "https://schoolmaker.com/blog/substack-pricing"
+      "Substack Help: how much does Substack cost?",
+      "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost"
+    ],
+    [
+      "Substack: going paid",
+      "https://substack.com/going-paid"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Email & community",
   "cat": "email",
   "pay_short": "10%",

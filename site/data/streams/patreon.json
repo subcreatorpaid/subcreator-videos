@@ -3,15 +3,15 @@
  "title": "Patreon memberships",
  "one_liner": "Fans pay monthly for extras: bonus posts, early videos, behind the scenes.",
  "followers": "None, but you need fans who want more from you.",
- "pay": "You set tier prices. New creators since 4 Aug 2025 pay a 10% platform fee plus processing (US card 2.9% + $0.30).",
- "pay_source": "https://support.patreon.com/hc/en-us/articles/36426991446797",
+ "pay": "You set tier prices. New creators since 4 Aug 2025 are on the standard plan: a 10% platform fee plus payment processing, which varies by country and payment method.",
+ "pay_source": "https://support.patreon.com/hc/en-us/articles/16733504643597-Pricing-FAQ",
  "steps": [
   "Pick one extra fans already ask for.",
   "Make one tier at a simple price.",
   "Prepare 4 posts before launch.",
   "Announce it in your next 3 videos."
  ],
- "catch": "Most creators start with a handful of members; it grows slowly and needs regular posts.",
+ "catch": "Most creators start with a handful of members; it grows slowly and needs regular posts. On iPhone, Apple takes 30% of new in-app memberships, so Patreon raises iOS prices about 43% by default.",
  "great_for": [
   "Art",
   "Podcasts",
@@ -22,8 +22,16 @@
  ],
  "sources": [
   [
+   "Patreon: Pricing FAQ (standard plan 10%)",
+   "https://support.patreon.com/hc/en-us/articles/16733504643597-Pricing-FAQ"
+  ],
+  [
    "Patreon: platform fee for new creators",
-   "https://support.patreon.com/hc/en-us/articles/36426991446797"
+   "https://support.patreon.com/hc/en-us/articles/36426991446797-A-standard-platform-fee-for-new-creators-effective-after-August-4-2025"
+  ],
+  [
+   "Patreon: how iOS in-app purchases work",
+   "https://support.patreon.com/hc/en-us/articles/27991664769677-How-iOS-in-app-purchases-work-on-Patreon"
   ],
   [
    "Axios: Patreon crosses $10 billion (Aug 2025)",
@@ -31,7 +39,7 @@
   ]
  ],
  "video": "",
- "checked": "2026-10-26",
+ "checked": "2026-12-01",
  "category": "Fan support",
  "cat": "fans",
  "pay_short": "10%",
@@ -54,6 +62,5 @@
   "Tier",
   "4 posts",
   "Announce"
- ],
- "needs_recheck": true
+ ]
 }

@@ -3,8 +3,8 @@
   "title": "Gumroad digital products",
   "one_liner": "Sell guides, templates and presets from a simple checkout page.",
   "followers": "None.",
-  "pay": "You set the price; Gumroad takes 10% + 50c per direct sale (plus card processing), 30% via Discover.",
-  "pay_source": "https://fungies.io/leaving-gumroad-cheaper-alternatives-2026/",
+  "pay": "You set the price; Gumroad takes 10% + 50c per direct sale (plus card processing 2.9% + 30c), or a flat 30% via Discover (processing included).",
+  "pay_source": "https://gumroad.com/help/article/66-gumroads-fees",
   "steps": [
     "Pick one problem your viewers ask about.",
     "Make a short guide or template.",
@@ -22,12 +22,16 @@
   ],
   "sources": [
     [
-      "Fungies: Gumroad pricing (Aug 2026)",
-      "https://fungies.io/leaving-gumroad-cheaper-alternatives-2026/"
+      "Gumroad Help: Gumroad's fees",
+      "https://gumroad.com/help/article/66-gumroads-fees"
+    ],
+    [
+      "Gumroad: pricing",
+      "https://gumroad.com/pricing"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Digital products",
   "cat": "prod",
   "pay_short": "10% + 50c",

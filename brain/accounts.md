@@ -17,5 +17,5 @@
 | Fiverr Affiliates | subcreatorpaid@gmail.com | affiliate | owner to log in |
 | Kaggle | | free GPU | AI host dropped; unused |
 | Gemini API (AI Studio) | | GitHub secret `GEMINI_API_KEY` (never in the repo) | trend scan (`scripts/gemini_draft.py scan`, workflow "Gemini trend scan") only. Image API has no free tier on this key (tested 30 Oct); images stay in Google Flow |
-| vidIQ | connector | research, voice | credits reset 14th monthly |
+| vidIQ | connector (YouTube connected to a different channel; IG/TikTok not connected, 1 Dec) | research, voice | 150 renewable credits/cycle, reset 30th (seen 1 Dec) |
 | Bitwarden | owner | passwords | |

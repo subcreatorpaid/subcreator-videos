@@ -3,15 +3,15 @@
   "title": "YouTube fan funding (expanded YPP)",
   "one_liner": "From 500 subscribers, fans can pay you through memberships, Super Thanks, Super Chat and Shopping.",
   "followers": "500 YouTube subscribers.",
-  "pay": "Fan payments and Shopping commissions; YouTube publishes no fixed rate. Ad revenue unlocks later at 1,000 subscribers + 4,000 watch hours (12 months) or 10M Shorts views (90 days).",
-  "pay_source": "https://support.google.com/youtube/answer/13429240?hl=en",
+  "pay": "Fan payments and Shopping commissions; YouTube publishes no fixed rate. Ad revenue unlocks later at 1,000 subscribers + 4,000 watch hours (12 months) or 10M Shorts views (90 days). From 1 Feb 2027, new YPP applicants need 8,000 watch hours (12 months) or 20M Shorts views (90 days) for ads; fan-funding bar unchanged.",
+  "pay_source": "https://support.google.com/youtube/answer/13429240?hl=en-GB",
   "steps": [
     "Reach 500 subscribers.",
     "Post 3 valid public uploads in 90 days.",
     "Get 3,000 watch hours in 12 months or 3M Shorts views in 90 days.",
     "Turn on 2-Step Verification, link one AdSense account and apply."
   ],
-  "catch": "Only in eligible countries; review takes about a month; no ad revenue share at this tier.",
+  "catch": "Only in eligible countries; review takes about a month; no ad revenue share at this tier. From 1 Feb 2027 the ad tier gets harder for new applicants (existing partners unaffected).",
   "great_for": [
     "Tutorials",
     "Gaming",
@@ -23,11 +23,15 @@
   "sources": [
     [
       "YouTube Help: expanded YouTube Partner Program",
-      "https://support.google.com/youtube/answer/13429240?hl=en"
+      "https://support.google.com/youtube/answer/13429240?hl=en-GB"
+    ],
+    [
+      "YouTube Official Blog: YPP updates for 2027 (10 Aug 2026)",
+      "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
     ]
   ],
   "video": "20261028_youtube_500_subs",
-  "checked": "2026-10-25",
+  "checked": "2026-12-01",
   "category": "Platform payouts",
   "cat": "plat",
   "pay_short": "500",

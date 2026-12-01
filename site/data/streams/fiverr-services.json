@@ -3,8 +3,8 @@
   "title": "Fiverr services",
   "one_liner": "Sell a service like editing, thumbnails or UGC videos as a Fiverr gig.",
   "followers": "None.",
-  "pay": "You set the price; Fiverr keeps 20% of each order (incl. tips). Money clears after 14 days (7 for Top Rated/Pro). Check Fiverr's page.",
-  "pay_source": "https://wise.com/us/blog/how-to-get-paid-on-fiverr",
+  "pay": "You set the price; Fiverr keeps 20% of each order (incl. tips). Money clears after 14 days (7 for Seller Plus, Top Rated and Pro).",
+  "pay_source": "https://www.fiverr.com/resources/guides/business/fiverr-vs-freelancer",
   "steps": [
     "Pick one service you can deliver well.",
     "Write a title with buyers' words.",
@@ -22,12 +22,16 @@
   ],
   "sources": [
     [
-      "Wise: how to get paid on Fiverr",
-      "https://wise.com/us/blog/how-to-get-paid-on-fiverr"
+      "Fiverr: flat 20% commission incl. tips",
+      "https://www.fiverr.com/resources/guides/business/fiverr-vs-freelancer"
+    ],
+    [
+      "Fiverr Help: order process and clearance",
+      "https://help.fiverr.com/hc/en-us/articles/360010639617-Managing-your-orders-A-freelancer-s-guide-to-the-Fiverr-order-process"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Services",
   "cat": "svc",
   "pay_short": "20%",

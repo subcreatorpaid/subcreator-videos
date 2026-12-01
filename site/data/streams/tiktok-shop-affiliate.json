@@ -2,16 +2,16 @@
   "slug": "tiktok-shop-affiliate",
   "title": "TikTok Shop affiliate",
   "one_liner": "Earn a commission when people buy products you show on TikTok.",
-  "followers": "Reported 1,000 followers (3rd party; check TikTok's page).",
+  "followers": "1,000 followers, 18+, based in the US (TikTok Shop US rules; other countries set their own).",
   "pay": "Commission set per product by the seller; TikTok publishes no fixed rate.",
-  "pay_source": "https://stackinfluence.com/blog/5-tiktok-monetization-paths-that-pay-creators-in-2026",
+  "pay_source": "https://seller-us.tiktok.com/university/essay?knowledge_id=6939143037667118&lang=en",
   "steps": [
     "Reach the follower bar.",
     "Join TikTok Shop affiliate in TikTok Studio.",
     "Add products you've really used.",
     "Show them in use; tag the product."
   ],
-  "catch": "Only in TikTok Shop countries; commissions vary and returns can cancel them.",
+  "catch": "Only in TikTok Shop countries; under 5,000 followers you start in a pilot program; ID check after your first commission; commissions vary and returns can cancel them.",
   "great_for": [
     "Beauty",
     "Home",
@@ -22,16 +22,20 @@
   ],
   "sources": [
     [
-      "Stack Influence: 5 TikTok monetization paths (Jun 2026)",
-      "https://stackinfluence.com/blog/5-tiktok-monetization-paths-that-pay-creators-in-2026"
+      "TikTok Shop US: Creator Eligibility Policy (updated 25 Sep 2026)",
+      "https://seller-us.tiktok.com/university/essay?knowledge_id=6939143037667118&lang=en"
+    ],
+    [
+      "TikTok Shop US: Before becoming a TikTok Shop creator (updated 9 Oct 2026)",
+      "https://seller-us.tiktok.com/university/essay?knowledge_id=7608640301074219&lang=en"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Affiliate",
   "cat": "aff",
   "pay_short": "1,000",
-  "pay_unit": "followers (reported)",
+  "pay_unit": "followers to start",
   "start": "Products you use",
   "letter": "S",
   "match": {

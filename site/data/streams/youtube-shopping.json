@@ -2,16 +2,16 @@
   "slug": "youtube-shopping",
   "title": "YouTube Shopping affiliate",
   "one_liner": "Tag products in your videos and earn when viewers buy.",
-  "followers": "YouTube Partner Program from 500 subscribers (since 27 Mar 2026), in eligible countries.",
-  "pay": "Brands set the commission. Paid via AdSense 60-120 days after the purchase; returns reverse it.",
-  "pay_source": "https://ppc.land/youtube-opens-shopping-affiliate-program-to-creators-with-500-subscribers/",
+  "followers": "YouTube Partner Program from 500 subscribers, in eligible countries (YouTube lists 18, incl. US, UK, India, Brazil). Not for music channels or Made for Kids channels.",
+  "pay": "Brands set the commission and attribution window. Paid via AdSense 60-120 days after the purchase; returns reverse it.",
+  "pay_source": "https://support.google.com/youtube/answer/13376398?hl=en",
   "steps": [
     "Join the expanded YouTube Partner Program at 500 subscribers.",
     "Turn on Shopping in YouTube Studio.",
     "Tag products you use in videos and Shorts.",
     "Track clicks for 30 days."
   ],
-  "catch": "Slow payouts (60-120 days), country limits, and many enrolled creators earn small amounts.",
+  "catch": "Slow payouts (60-120 days), country limits, no music or kids channels, and many enrolled creators earn small amounts.",
   "great_for": [
     "Tech",
     "Beauty",
@@ -22,16 +22,16 @@
   ],
   "sources": [
     [
-      "PPC Land: YouTube Shopping opens to 500 subscribers (Mar 2026)",
-      "https://ppc.land/youtube-opens-shopping-affiliate-program-to-creators-with-500-subscribers/"
+      "YouTube Help: Shopping affiliate program overview and eligibility",
+      "https://support.google.com/youtube/answer/13376398?hl=en"
     ],
     [
-      "PPC Land: 35 markets by year end (Sep 2026)",
-      "https://ppc.land/youtube-creators-in-35-markets-to-earn-shopping-commissions-by-year-end/"
+      "YouTube Help: expanded YouTube Partner Program (500 subscribers)",
+      "https://support.google.com/youtube/answer/13429240?hl=en-GB"
     ]
   ],
   "video": "",
-  "checked": "2026-10-26",
+  "checked": "2026-12-01",
   "category": "Affiliate",
   "cat": "aff",
   "pay_short": "500",

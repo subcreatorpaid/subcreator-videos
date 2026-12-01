@@ -4,14 +4,14 @@
   "one_liner": "Fans pay a monthly membership you set up on Spotify for bonus podcast content.",
   "followers": "None. You need 100 listeners and 100 hours listened on Spotify in the last 30 days.",
   "pay": "Creators keep 90% of revenue; you set the tiers and prices. Example only: 20 members at $5 = $100, you keep $90.",
-  "pay_source": "https://newsroom.spotify.com/2026-10-20/spotify-memberships-creators/",
+  "pay_source": "https://creators.spotify.com/resources/news/memberships",
   "steps": [
     "Host the show on Spotify for Creators or Megaphone.",
     "Publish 3 episodes.",
     "Reach 100 listeners and 100 consumption hours in 30 days.",
     "Set up your tiers and the bonus content members get."
   ],
-  "catch": "Live in 34 markets only; fans must be Free or Premium users in those markets, and you only get contact details from fans who opt in.",
+  "catch": "Launched in 34 markets only (Spotify newsroom, Oct 2026); fans must be Free or Premium users in those markets, and you only get contact details from fans who opt in.",
   "great_for": [
     "Interview shows",
     "Hobby podcasts",
@@ -22,12 +22,16 @@
   ],
   "sources": [
     [
+      "Spotify for Creators: Memberships",
+      "https://creators.spotify.com/resources/news/memberships"
+    ],
+    [
       "Spotify newsroom: Memberships (20 Oct 2026)",
       "https://newsroom.spotify.com/2026-10-20/spotify-memberships-creators/"
     ]
   ],
   "video": "20261026_spotify_memberships",
-  "checked": "2026-10-25",
+  "checked": "2026-12-01",
   "category": "Platform payouts",
   "cat": "plat",
   "pay_short": "90%",
