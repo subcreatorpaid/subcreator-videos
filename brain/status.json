@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-01 10:30",
- "updated_by": "monthly run (money, researcher, strategist, secretary)",
+ "updated": "2026-12-02 08:00",
+ "updated_by": "secretary daily run",
  "today": [
   {
-   "task": "Open the Week of 30 Nov review doc (10 posts, 30 Nov - 6 Dec; last week's unposted drafts, re-dated and corrected) and say 'approve the week' in a Claude session",
+   "task": "Open the Week of 30 Nov review doc (10 posts) and say 'approve the week' in a Claude session. Posts 1-3 (30 Nov - 1 Dec) are already missed; dates will be re-spread on approval",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
    "mins": 15
   },
   {
-   "task": "Read the monthly report (November: $0 earned, 3 followers on IG+TikTok, 5 money moves incl. 5-min bio-link fix on Instagram and TikTok)",
-   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md",
+   "task": "Fix the Instagram and TikTok bio link: set it to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' (guide is live). Then reply 'bios fixed'",
+   "link": "https://www.instagram.com/subcreatorpaid/",
    "mins": 5
   },
   {
@@ -35,13 +35,13 @@
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved). Posts 1-2 (30 Nov) are already missed; post 3 is due today. Dates will be re-spread on approval",
+   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved). Posts 1-3 (30 Nov - 1 Dec) are already missed; posts 4-5 are due today. Dates will be re-spread on approval",
    "say": "approve the week",
    "since": "2026-11-29",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
   },
   {
-   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 37 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
+   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 38 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (3 weeks without posts). Week of 30 Nov drafts are ready; say \"approve the week\" to render and schedule. Guard passed 30 Nov (run 46497263222).",
+   "text": "Nothing is scheduled after 10 Nov (3+ weeks without posts). Week of 30 Nov drafts are ready; say \"approve the week\" to render and schedule. Guard passed 2 Dec (run 46801678147).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 33 days running (latest failed run 30 Nov: https://github.com/subcreatorpaid/subcreator-videos/actions/runs/46483711290). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (1 Dec: nothing new in covered programs).",
+   "text": "Gemini scan failed 34 days running (latest failed run 2 Dec 01:14 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (2 Dec: nothing new in covered programs; YouTube YPP change from 29 Nov already covered).",
    "since": "2026-10-30"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 37 days: check email)",
+   "status": "in review (since 25 Oct, 38 days: check email)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
@@ -150,7 +150,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-11-30",
+  "checked": "2026-12-02",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
