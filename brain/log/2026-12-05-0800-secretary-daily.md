@@ -1,0 +1,1 @@
+2026-12-05 08:00 | secretary | daily run: guard ok (4 Dec), scan found nothing new, posts 1-8 of week 30 Nov missed, status+dashboard rebuilt | owner: approve the week, fix bios, fix Sunday task access

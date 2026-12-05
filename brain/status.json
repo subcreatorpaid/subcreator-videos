@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04 08:00",
+ "updated": "2026-12-05 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
-   "task": "Open the Week of 30 Nov review doc (10 posts) and say 'approve the week' in a Claude session. Posts 1-6 (30 Nov - 3 Dec) are already missed; post 7-8 are due today; dates will be re-spread on approval",
+   "task": "Open the Week of 30 Nov review doc (10 posts) and say 'approve the week' in a Claude session. Posts 1-8 (30 Nov - 4 Dec) are already missed; posts 9-10 are due 5-6 Dec; dates will be re-spread on approval",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
    "mins": 15
   },
@@ -35,7 +35,7 @@
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved). Posts 1-6 (30 Nov - 3 Dec) are already missed; posts 7-8 are due today. Dates will be re-spread on approval",
+   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof), 30 Nov - 6 Dec. Replaces the week of 23 Nov (dates passed, never approved). Posts 1-8 (30 Nov - 4 Dec) are already missed; posts 9-10 are due 5-6 Dec. Dates will be re-spread on approval",
    "say": "approve the week",
    "since": "2026-11-29",
    "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (3+ weeks without posts; posts 1-6 of the 30 Nov week are now missed). Say \"approve the week\" to render and schedule. Guard passed 3 Dec (run 47062893054).",
+   "text": "Nothing is scheduled after 10 Nov (3+ weeks without posts; posts 1-8 of the 30 Nov week are now missed). Say \"approve the week\" to render and schedule. Guard passed 4 Dec (run 47362380390).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 36 days running (latest failed run 3 Dec 06:15 UTC; none logged yet for 4 Dec). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (4 Dec: no new change in covered programs; YouTube YPP 2027 change already covered).",
+   "text": "Gemini scan failed 37 days running (latest failed run 4 Dec 14:19 UTC, manual rerun; none today). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (5 Dec: no new change in covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -150,7 +150,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
