@@ -1,99 +1,99 @@
 {
- "week_of": "2026-11-30",
- "review_doc": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
+ "week_of": "2026-12-07",
+ "review_doc": "https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj",
  "status": "drafted",
  "status_flow": "drafted -> approved -> rendered -> checked -> scheduled -> posted",
  "notes": [
-  "Week of 30 Nov: planned by the Sunday run 29 Nov (could not push; 5th time). Re-applied from the live Control Room by the 30 Nov secretary run; scripts and captions are in the review doc https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7. Post 1 corrected from the official YouTube blog. Slugs filled by the creator after 'approve the week'.",
-  "Week of 23 Nov retired (dates passed unapproved). Earlier weeks are in git history."
+  "Week of 7 Dec: planned by the Sunday run 6 Dec (could not push; 6th time). Titles, dates, types and links re-applied from the live Control Room by the 7 Dec secretary run; scripts and captions are in the review doc https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj. Slugs filled by the creator after 'approve the week'.",
+  "Week of 30 Nov retired (dates passed unapproved). Earlier weeks are in git history."
  ],
  "posts": [
   {
    "n": 1,
-   "day": "2026-11-30",
+   "day": "2026-12-07",
    "type": "value",
-   "title": "YouTube Doubles The Monetisation Bar In February",
+   "title": "Twitch Pays At 25 Followers Now. Here's The Catch",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 2,
-   "day": "2026-11-30",
+   "day": "2026-12-07",
    "type": "tool",
-   "title": "The $0 Way To Turn One Podcast Into 10 Shorts",
+   "title": "OpusClip's Free Clips Stop Exporting After 3 Days",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 3,
-   "day": "2026-12-01",
+   "day": "2026-12-08",
    "type": "value",
-   "title": "5 Ways Accounts Under 2,000 Followers Get Paid",
+   "title": "YouTube Doubles The Monetisation Bar In February",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 4,
-   "day": "2026-12-02",
+   "day": "2026-12-09",
    "type": "value",
-   "title": "Patreon On iPhone Can Cost Your Fans 43% More",
-   "affiliate": "beehiiv",
+   "title": "TikTok Shop Pays At 1,000 Followers. Not Everywhere",
+   "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 5,
-   "day": "2026-12-02",
+   "day": "2026-12-09",
    "type": "tool",
-   "title": "Skool's $9 Plan Costs More Than $9. Here's When",
-   "affiliate": "skool",
+   "title": "The Free AI Voice Plan You Can't Use For Paid Work",
+   "affiliate": "elevenlabs",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 6,
-   "day": "2026-12-03",
+   "day": "2026-12-10",
    "type": "value",
-   "title": "Are You Giving Brands Your Video Twice For Free?",
+   "title": "Spotify Lets Podcasters Keep 90% From 100 Listeners",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 7,
-   "day": "2026-12-04",
+   "day": "2026-12-11",
    "type": "value",
-   "title": "Ko-fi Takes 0% Of Tips. Here's Where It Takes 5%",
-   "affiliate": "skool",
-   "slug": null,
-   "status": "drafted"
-  },
-  {
-   "n": 8,
-   "day": "2026-12-04",
-   "type": "tool",
-   "title": "The Free AI Voice Plan Has A Catch For Creators",
-   "affiliate": "elevenlabs",
-   "slug": null,
-   "status": "drafted"
-  },
-  {
-   "n": 9,
-   "day": "2026-12-05",
-   "type": "value",
-   "title": "YouTube Is Testing $20 Payouts (Not $100)",
+   "title": "Brands Pay $75-$150 For Videos You Never Post",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
+   "n": 8,
+   "day": "2026-12-11",
+   "type": "tool",
+   "title": "Your Newsletter Is Free Until 2,500 Subscribers",
+   "affiliate": "beehiiv",
+   "slug": null,
+   "status": "drafted"
+  },
+  {
+   "n": 9,
+   "day": "2026-12-12",
+   "type": "value",
+   "title": "Patreon On iPhone Can Cost Your Fans 43% More",
+   "affiliate": "skool",
+   "slug": null,
+   "status": "drafted"
+  },
+  {
    "n": 10,
-   "day": "2026-12-06",
+   "day": "2026-12-13",
    "type": "proof",
-   "title": "6 Weeks In: Our Real Numbers, Still $0",
+   "title": "7 Weeks In: 3 Followers, $0, And What We're Changing",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"

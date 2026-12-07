@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06 08:00",
+ "updated": "2026-12-07 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
-   "task": "Open the Week of 30 Nov review doc (10 posts) and say 'approve the week' in a Claude session. All 10 posts are now past their dates (week ended 6 Dec); dates will be re-spread on approval",
-   "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7",
+   "task": "Open the Week of 7 Dec review doc (10 posts, Mon 7 - Sun 13 Dec) and say 'approve the week' in a Claude session. It replaces the unapproved week of 30 Nov (posts 1-2 are due today)",
+   "link": "https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj",
    "mins": 15
   },
   {
-   "task": "Fix the Instagram and TikTok bio link: set it to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' (guide is live). Then reply 'bios fixed'",
+   "task": "Fix the Instagram and TikTok bio link: set it to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' (guide is live). Needed before tool posts 2, 5, 8. Then reply 'bios fixed'",
    "link": "https://www.instagram.com/subcreatorpaid/",
    "mins": 5
   },
   {
-   "task": "Fix the Sunday task's GitHub access (5th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
+   "task": "Fix the Sunday task's GitHub access (6th Sunday it could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
    "link": "https://claude.ai",
    "mins": 5
   }
@@ -30,18 +30,18 @@
    "since": "2026-10-26"
   },
   {
-   "what": "Which finished videos (001-036) to schedule, if any, besides the week of 30 Nov drafts. n05 (10 Nov) is the last video in Buffer",
+   "what": "Which finished videos (001-036) to schedule, if any, besides the week of 7 Dec drafts. n05 (10 Nov) is the last video in Buffer",
    "say": "schedule videos <numbers> from 11 Nov",
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 30 Nov: 10 posts (6 value, 3 tool, 1 proof). All dates (30 Nov - 6 Dec) have now passed; dates will be re-spread on approval",
+   "what": "Week of 7 Dec: 10 posts (6 value, 3 tool, 1 proof), Mon 7 - Sun 13 Dec; replaces the unapproved week of 30 Nov",
    "say": "approve the week",
-   "since": "2026-11-29",
-   "link": "https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7"
+   "since": "2026-12-06",
+   "link": "https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj"
   },
   {
-   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 38 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
+   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 43 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -63,7 +63,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Sunday runs 8, 15, 22 and 29 Nov could not push to GitHub (repo not in the scheduled task's authorised repositories). The 29 Nov plan was recovered by the 30 Nov run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/R4DgKoH9Br3A2HDQYDhKK7.",
+   "text": "Sunday runs 8, 15, 22, 29 Nov and 6 Dec could not push to GitHub (repo not in the scheduled task's authorised repositories). The 6 Dec plan was re-applied by the 7 Dec run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj.",
    "since": "2026-11-08"
   },
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (nearly 4 weeks without posts; all 10 posts of the 30 Nov week are now past their dates). Say \"approve the week\" to render and schedule. Guard passed 5 Dec (run 47538618600).",
+   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). The week of 30 Nov expired unapproved; posts 1-2 of the week of 7 Dec are due today. Say \"approve the week\" to render and schedule. Guard passed 6 Dec (run 47669576544).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 38 days running (latest failed run 5 Dec 15:13 UTC, manual rerun; none today). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (6 Dec: no new change in covered programs).",
+   "text": "Gemini scan failed 39 days running (latest failed run 6 Dec 15:15 UTC; none today yet). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (7 Dec: only news not touching covered programs: YouTube Music stops subscription royalties for fully AI-made tracks; Meta penalises unlabeled AI content).",
    "since": "2026-10-30"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 38 days: check email)",
+   "status": "in review (since 25 Oct, 43 days: check email)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
@@ -150,17 +150,17 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
  },
  "last_week": {
-  "summary": "Week of 23 Nov: no data. 0 of 10 posts published (week never approved; last post n05 on 10 Nov). Followers IG+TT: no new reading; needed pace now ~1,300/week. Email list 1, earned $0, costs $0 known. Review: brain/research/2026-11-29-review.md (only in the 29 Nov run, not pushed)",
+  "summary": "Week of 30 Nov: no data. 0 of 10 posts published (week never approved; last post n05 on 10 Nov). Followers IG+TT: no new reading (1 Dec: 3). Email list 1, earned $0, costs $0 known. The 6 Dec review text is only in the live dashboard (push blocked).",
   "suggestions": [
-   "secretary/owner: one 'approve the week' for 30 Nov - 6 Dec unlocks 10 posts",
-   "owner: give the Sunday task repo push access and connect the stats keys (YT_API_KEY, IG_TOKEN, CF_API_TOKEN) so weekly numbers are real",
-   "researcher: facts refresh of the 16 stream files before Stage B renders"
+   "secretary/owner: one 'approve the week' for 7-13 Dec unlocks 10 posts",
+   "owner: fix the Sunday task's GitHub access and the IG/TikTok bio links before any tool video posts",
+   "creator: after approval render posts 1-3 first so the week can start Tuesday"
   ]
  },
  "money": {
