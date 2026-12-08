@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 08:00",
+ "updated": "2026-12-08 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -63,7 +63,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Sunday runs 8, 15, 22, 29 Nov and 6 Dec could not push to GitHub (repo not in the scheduled task's authorised repositories). The 6 Dec plan was re-applied by the 7 Dec run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj.",
+   "text": "Sunday runs 8, 15, 22, 29 Nov 6 Dec could not push to GitHub (repo not in the scheduled task's authorised repositories). The 6 Dec plan was re-applied by the 7 Dec run from the live dashboard; full scripts and research live only in the review doc https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj.",
    "since": "2026-11-08"
   },
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). The week of 30 Nov expired unapproved; posts 1-2 of the week of 7 Dec are due today. Say \"approve the week\" to render and schedule. Guard passed 6 Dec (run 47669576544).",
+   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). Posts 1-2 of the week of 7 Dec (7 Dec) were missed and post 3 is due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 7 Dec (run 47906773381).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 39 days running (latest failed run 6 Dec 15:15 UTC; none today yet). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (7 Dec: only news not touching covered programs: YouTube Music stops subscription royalties for fully AI-made tracks; Meta penalises unlabeled AI content).",
+   "text": "Gemini scan failed 40 days running (latest failed run 7 Dec 18:28 UTC; none today yet). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (8 Dec: nothing new touching covered programs; only already-known YouTube 8,000-hour change coverage).",
    "since": "2026-10-30"
   },
   {
@@ -150,7 +150,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
