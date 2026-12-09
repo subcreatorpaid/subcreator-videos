@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 08:00",
+ "updated": "2026-12-09 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). Posts 1-2 of the week of 7 Dec (7 Dec) were missed and post 3 is due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 7 Dec (run 47906773381).",
+   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). Posts 1-3 of the week of 7 Dec (7-8 Dec) were missed and posts 4-5 are due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 8 Dec (run 48135987245).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 40 days running (latest failed run 7 Dec 18:28 UTC; none today yet). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (8 Dec: nothing new touching covered programs; only already-known YouTube 8,000-hour change coverage).",
+   "text": "Gemini scan failed 41 days running (latest failed run 8 Dec 17:40 UTC; none today yet). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (9 Dec: nothing new touching covered programs; only already-known YouTube 2027 partner-programme change coverage).",
    "since": "2026-10-30"
   },
   {
