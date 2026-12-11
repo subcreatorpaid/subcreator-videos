@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 08:00",
+ "updated": "2026-12-11 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (4 weeks without posts). Posts 1-5 of the week of 7 Dec (7-9 Dec) were missed and post 6 is due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 9 Dec (run 48410057550).",
+   "text": "Nothing is scheduled after 10 Nov (4+ weeks without posts). Posts 1-6 of the week of 7 Dec (7-10 Dec) were missed; posts 7 and 8 are due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 10 Dec (run 48671131390).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 42 days running (latest failed run 9 Dec 19:58 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (10 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
+   "text": "Gemini scan failed 43 days running (latest failed run 10 Dec 21:58 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (11 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
    "since": "2026-10-30"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 43 days: check email)",
+   "status": "in review (since 25 Oct, 44 days: check email)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
