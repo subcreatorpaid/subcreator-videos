@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 08:00",
+ "updated": "2026-12-13 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -41,7 +41,7 @@
    "link": "https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj"
   },
   {
-   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 43 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
+   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 44 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (4+ weeks without posts). Posts 1-8 of the week of 7 Dec (7-11 Dec) were missed; post 9 is due today and post 10 tomorrow, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 11 Dec (run 48901025944).",
+   "text": "Nothing is scheduled after 10 Nov (4+ weeks without posts). Posts 1-9 of the week of 7 Dec were missed; post 10 is due today, all still unapproved. Say \"approve the week\" to render and schedule. Guard passed 12 Dec (run 49035187801).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 44 days running (latest failed run 11 Dec 22:53 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (12 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
+   "text": "Gemini scan failed 45 days running (latest failed run 12 Dec 21:34 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (13 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
    "since": "2026-10-30"
   },
   {
