@@ -1,43 +1,34 @@
 {
- "week_of": "2026-12-07",
- "review_doc": "https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj",
+ "week_of": "2026-12-14",
+ "review_doc": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi",
  "status": "drafted",
  "status_flow": "drafted -> approved -> rendered -> checked -> scheduled -> posted",
  "notes": [
-  "Week of 7 Dec: planned by the Sunday run 6 Dec (could not push; 6th time). Titles, dates, types and links re-applied from the live Control Room by the 7 Dec secretary run; scripts and captions are in the review doc https://claude.ai/artifact/Bs7hHWktxPkDfqPmJR3YYj. Slugs filled by the creator after 'approve the week'.",
-  "Week of 30 Nov retired (dates passed unapproved). Earlier weeks are in git history."
+  "Week of 14 Dec: planned by the Sunday run 13 Dec (could not push; 7th time). Titles, dates, types and links re-applied from the live Control Room by the 14 Dec secretary run; scripts and captions are in the review doc https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi. Slugs filled by the creator after 'approve the week'.",
+  "Week of 7 Dec retired (dates passed unapproved). Earlier weeks are in git history."
  ],
  "posts": [
   {
    "n": 1,
-   "day": "2026-12-07",
+   "day": "2026-12-14",
    "type": "value",
-   "title": "Twitch Pays At 25 Followers Now. Here's The Catch",
+   "title": "YouTube Doubles The Monetisation Bar In February",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 2,
-   "day": "2026-12-07",
+   "day": "2026-12-14",
    "type": "tool",
-   "title": "OpusClip's Free Clips Stop Exporting After 3 Days",
-   "affiliate": "opusclip",
-   "slug": null,
-   "status": "drafted"
-  },
-  {
-   "n": 3,
-   "day": "2026-12-08",
-   "type": "value",
-   "title": "YouTube Doubles The Monetisation Bar In February",
+   "title": "Your Newsletter Is Free Until 2,500 Subscribers",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
   },
   {
-   "n": 4,
-   "day": "2026-12-09",
+   "n": 3,
+   "day": "2026-12-15",
    "type": "value",
    "title": "TikTok Shop Pays At 1,000 Followers. Not Everywhere",
    "affiliate": "opusclip",
@@ -45,17 +36,26 @@
    "status": "drafted"
   },
   {
+   "n": 4,
+   "day": "2026-12-16",
+   "type": "value",
+   "title": "Gumroad Takes 30% If Buyers Find You There",
+   "affiliate": "skool",
+   "slug": null,
+   "status": "drafted"
+  },
+  {
    "n": 5,
-   "day": "2026-12-09",
+   "day": "2026-12-16",
    "type": "tool",
-   "title": "The Free AI Voice Plan You Can't Use For Paid Work",
-   "affiliate": "elevenlabs",
+   "title": "Skool Costs $9 A Month. The 10% Is The Real Price",
+   "affiliate": "skool",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 6,
-   "day": "2026-12-10",
+   "day": "2026-12-17",
    "type": "value",
    "title": "Spotify Lets Podcasters Keep 90% From 100 Listeners",
    "affiliate": "opusclip",
@@ -64,36 +64,36 @@
   },
   {
    "n": 7,
-   "day": "2026-12-11",
+   "day": "2026-12-18",
    "type": "value",
-   "title": "Brands Pay $75-$150 For Videos You Never Post",
+   "title": "YouTube Shopping Opens At 500 Subscribers",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 8,
-   "day": "2026-12-11",
+   "day": "2026-12-18",
    "type": "tool",
-   "title": "Your Newsletter Is Free Until 2,500 Subscribers",
-   "affiliate": "beehiiv",
+   "title": "The Free AI Voice Plan You Can't Use For Paid Work",
+   "affiliate": "elevenlabs",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 9,
-   "day": "2026-12-12",
+   "day": "2026-12-19",
    "type": "value",
-   "title": "Patreon On iPhone Can Cost Your Fans 43% More",
-   "affiliate": "skool",
+   "title": "Twitch Pays At 25 Followers Now. Here's The Catch",
+   "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 10,
-   "day": "2026-12-13",
+   "day": "2026-12-20",
    "type": "proof",
-   "title": "7 Weeks In: 3 Followers, $0, And What We're Changing",
+   "title": "8 Weeks In: 3 Followers, $0. Here's Why",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
