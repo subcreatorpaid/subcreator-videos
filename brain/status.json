@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 08:00",
+ "updated": "2026-12-15 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -41,7 +41,7 @@
    "link": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi"
   },
   {
-   "what": "Kit affiliate: check subcreatorpaid@gmail.com for the PartnerStack decision (in review 44 days; the inbox connected to Claude is a different account). If nothing by 15 Dec, beehiiv stays the only newsletter CTA",
+   "what": "Kit affiliate: the 15 Dec deadline has passed (in review 51 days). Check subcreatorpaid@gmail.com for the PartnerStack decision; if nothing, beehiiv stays the only newsletter CTA (we proceed that way)",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (5 weeks without posts). The week of 7 Dec passed unapproved; the week of 14 Dec is drafted (posts 1-2 due today). Say \"approve the week\" to render and schedule. Guard passed 13 Dec (run 49169990624).",
+   "text": "Nothing is scheduled after 10 Nov (5 weeks without posts). The week of 14 Dec is drafted but unapproved: posts 1-2 were due 14 Dec and post 3 is due today, nothing can go out until you say \"approve the week\". Guard passed 15 Dec (run 49446819478).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 46 days running (latest failed run 13 Dec 20:55 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (14 Dec: nothing new touching covered programs; only already-known YouTube 2027 partner-programme coverage).",
+   "text": "Gemini scan failed 47 days running (latest failed run 15 Dec 00:34 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (15 Dec: nothing new touching covered programs; only already-known YouTube 2027 partner-programme coverage).",
    "since": "2026-10-30"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 48 days: check email)",
+   "status": "in review (since 25 Oct, 51 days: check email)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
