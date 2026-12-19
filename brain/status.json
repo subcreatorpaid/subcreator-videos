@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18 08:00",
+ "updated": "2026-12-19 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
-   "task": "Open the Week of 14 Dec review doc (10 posts, Mon 14 - Sun 20 Dec) and say 'approve the week' in a Claude session. It replaces the unapproved week of 7 Dec",
+   "task": "Open the Week of 14 Dec review doc (10 posts; posts 1-8 now overdue, 9 due today) and say 'approve the week' in a Claude session. It replaces the unapproved week of 7 Dec",
    "link": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi",
    "mins": 15
   },
@@ -41,7 +41,7 @@
    "link": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi"
   },
   {
-   "what": "Kit affiliate: the 15 Dec deadline has passed (in review 52 days). Check subcreatorpaid@gmail.com for the PartnerStack decision; if nothing, beehiiv stays the only newsletter CTA (we proceed that way)",
+   "what": "Kit affiliate: the 15 Dec deadline has passed (in review 55 days). Check subcreatorpaid@gmail.com for the PartnerStack decision; if nothing, beehiiv stays the only newsletter CTA (we proceed that way)",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (5+ weeks without posts). The week of 14 Dec is drafted but unapproved: posts 1-6 are overdue and posts 7-8 are due today (18 Dec); nothing can go out until you say \"approve the week\". Guard passed 17 Dec (run 50065763172).",
+   "text": "Nothing is scheduled after 10 Nov (5+ weeks without posts). The week of 14 Dec is drafted but unapproved: posts 1-8 are overdue and post 9 is due today (19 Dec), post 10 tomorrow; nothing can go out until you say \"approve the week\". Guard passed 18 Dec (run 50302214004).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 50 days running (latest failed run 17 Dec 12:23 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (18 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
+   "text": "Gemini scan failed 51 days running (latest failed run 18 Dec 11:58 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (19 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
    "since": "2026-10-30"
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 52 days: check email)",
+   "status": "in review (since 25 Oct, 55 days: check email)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
@@ -150,7 +150,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
