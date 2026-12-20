@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19 08:00",
+ "updated": "2026-12-20 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
-   "task": "Open the Week of 14 Dec review doc (10 posts; posts 1-8 now overdue, 9 due today) and say 'approve the week' in a Claude session. It replaces the unapproved week of 7 Dec",
+   "task": "Open the Week of 14 Dec review doc (10 posts; posts 1-9 now overdue, 10 due today, week ends today) and say 'approve the week' in a Claude session. It replaces the unapproved week of 7 Dec",
    "link": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi",
    "mins": 15
   },
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (5+ weeks without posts). The week of 14 Dec is drafted but unapproved: posts 1-8 are overdue and post 9 is due today (19 Dec), post 10 tomorrow; nothing can go out until you say \"approve the week\". Guard passed 18 Dec (run 50302214004).",
+   "text": "Nothing is scheduled after 10 Nov (6+ weeks without posts). The week of 14 Dec is drafted but unapproved: posts 1-9 are overdue and post 10 is due today (20 Dec); nothing can go out until you say \"approve the week\". Guard passed 19 Dec (run 50488360052).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 51 days running (latest failed run 18 Dec 11:58 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (19 Dec: nothing new touching covered programs; only the already-known YouTube 2027 partner-programme coverage).",
+   "text": "Gemini scan failed 52 days running (latest failed run 19 Dec 11:29 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (20 Dec: nothing new touching covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -150,7 +150,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76
