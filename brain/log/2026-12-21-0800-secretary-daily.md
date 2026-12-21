@@ -1,0 +1,1 @@
+2026-12-21 08:00 | secretary | daily run: guard passed (20 Dec), light scan found nothing new, week-plan.json re-applied for week of 21 Dec from live dashboard, dashboard refreshed | owner: approve the week (post 1 due today), fix bio links, fix Sunday task GitHub access

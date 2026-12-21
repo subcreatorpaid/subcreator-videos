@@ -1,16 +1,16 @@
 {
- "week_of": "2026-12-14",
- "review_doc": "https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi",
+ "week_of": "2026-12-21",
+ "review_doc": "https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3",
  "status": "drafted",
  "status_flow": "drafted -> approved -> rendered -> checked -> scheduled -> posted",
  "notes": [
-  "Week of 14 Dec: planned by the Sunday run 13 Dec (could not push; 7th time). Titles, dates, types and links re-applied from the live Control Room by the 14 Dec secretary run; scripts and captions are in the review doc https://claude.ai/artifact/HnBEgN5i1ZinVCjyUgJqXi. Slugs filled by the creator after 'approve the week'.",
-  "Week of 7 Dec retired (dates passed unapproved). Earlier weeks are in git history."
+  "Week of 21 Dec: planned by the Sunday run 20 Dec (could not push; 8th time). Titles, dates, types and links re-applied from the live Control Room by the 21 Dec secretary run; scripts and captions are in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3. Slugs filled by the creator after 'approve the week'.",
+  "Week of 14 Dec retired (dates passed unapproved). Earlier weeks are in git history."
  ],
  "posts": [
   {
    "n": 1,
-   "day": "2026-12-14",
+   "day": "2026-12-21",
    "type": "value",
    "title": "YouTube Doubles The Monetisation Bar In February",
    "affiliate": "opusclip",
@@ -19,7 +19,7 @@
   },
   {
    "n": 2,
-   "day": "2026-12-14",
+   "day": "2026-12-21",
    "type": "tool",
    "title": "Your Newsletter Is Free Until 2,500 Subscribers",
    "affiliate": "beehiiv",
@@ -28,25 +28,25 @@
   },
   {
    "n": 3,
-   "day": "2026-12-15",
+   "day": "2026-12-22",
    "type": "value",
-   "title": "TikTok Shop Pays At 1,000 Followers. Not Everywhere",
+   "title": "Start 2027 With 0 Followers: 3 Streams That Pay",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 4,
-   "day": "2026-12-16",
+   "day": "2026-12-23",
    "type": "value",
    "title": "Gumroad Takes 30% If Buyers Find You There",
-   "affiliate": "skool",
+   "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 5,
-   "day": "2026-12-16",
+   "day": "2026-12-23",
    "type": "tool",
    "title": "Skool Costs $9 A Month. The 10% Is The Real Price",
    "affiliate": "skool",
@@ -55,7 +55,7 @@
   },
   {
    "n": 6,
-   "day": "2026-12-17",
+   "day": "2026-12-24",
    "type": "value",
    "title": "Spotify Lets Podcasters Keep 90% From 100 Listeners",
    "affiliate": "opusclip",
@@ -64,16 +64,16 @@
   },
   {
    "n": 7,
-   "day": "2026-12-18",
+   "day": "2026-12-25",
    "type": "value",
-   "title": "YouTube Shopping Opens At 500 Subscribers",
+   "title": "TikTok Shop Pays At 1,000 Followers. Not Everywhere",
    "affiliate": "opusclip",
    "slug": null,
    "status": "drafted"
   },
   {
    "n": 8,
-   "day": "2026-12-18",
+   "day": "2026-12-26",
    "type": "tool",
    "title": "The Free AI Voice Plan You Can't Use For Paid Work",
    "affiliate": "elevenlabs",
@@ -82,7 +82,7 @@
   },
   {
    "n": 9,
-   "day": "2026-12-19",
+   "day": "2026-12-26",
    "type": "value",
    "title": "Twitch Pays At 25 Followers Now. Here's The Catch",
    "affiliate": "opusclip",
@@ -91,9 +91,9 @@
   },
   {
    "n": 10,
-   "day": "2026-12-20",
+   "day": "2026-12-27",
    "type": "proof",
-   "title": "8 Weeks In: 3 Followers, $0. Here's Why",
+   "title": "9 Weeks In: 3 Followers, $0. Our 2027 Plan",
    "affiliate": "beehiiv",
    "slug": null,
    "status": "drafted"
