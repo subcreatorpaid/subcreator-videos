@@ -1,0 +1,1 @@
+2026-12-22 08:00 | secretary | daily run: guard passed (21 Dec), light scan found nothing new, 21 Dec posts 1-2 missed unapproved, dashboard refreshed | owner: approve the week, fix bio links, fix Sunday task GitHub access
