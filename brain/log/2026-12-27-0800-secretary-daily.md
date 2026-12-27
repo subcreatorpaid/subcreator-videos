@@ -1,0 +1,1 @@
+2026-12-27 08:00 | secretary | daily run: guard passed (26 Dec), Gemini scan still failing, light scan no verified change, week of 21 Dec ends with 9 posts missed | owner: approve the week, fix bio links, fix Sunday task GitHub access
