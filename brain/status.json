@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 08:00",
+ "updated": "2026-12-29 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 27 Dec (run 52118051282).",
+   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 28 Dec (runs 52252335376 and 52343643383).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 59 days running (latest failed run 27 Dec 12:40 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (28 Dec: no verified change to covered programs).",
+   "text": "Gemini scan failed 60 days running (latest failed run 28 Dec 15:36 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (29 Dec: only third-party roundups, no verified change to covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -103,7 +103,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Fact refresh due 31 Dec (3 days; all streams and programs, last checked 1 Dec).",
+   "text": "Fact refresh due 31 Dec (2 days; all streams and programs, last checked 1 Dec).",
    "since": "2026-12-21"
   }
  ],
