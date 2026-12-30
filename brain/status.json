@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 08:00",
+ "updated": "2026-12-30 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -63,7 +63,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Sunday runs 8 Nov - 27 Dec (9 in a row; nothing pushed 27 Dec) could not push to GitHub (repo not in the scheduled task's authorised repositories). The 20 Dec plan was re-applied to week-plan.json by the 21 Dec run from the live dashboard; full scripts live only in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3.",
+   "text": "Sunday runs 8 Nov - 27 Dec (9 in a row; no 28 Dec plan pushed) could not push to GitHub (repo not in the scheduled task's authorised repositories). The 20 Dec plan was re-applied to week-plan.json by the 21 Dec run from the live dashboard; full scripts live only in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3.",
    "since": "2026-11-08"
   },
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 28 Dec (runs 52252335376 and 52343643383).",
+   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 29 Dec (runs 52477294792 and 52550829796).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 60 days running (latest failed run 28 Dec 15:36 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (29 Dec: only third-party roundups, no verified change to covered programs).",
+   "text": "Gemini scan failed 60+ days running (latest failed run 29 Dec 14:33 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (30 Dec: only third-party roundups, no verified change to covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -103,7 +103,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Fact refresh due 31 Dec (2 days; all streams and programs, last checked 1 Dec).",
+   "text": "Fact refresh due 31 Dec (tomorrow; all streams and programs, last checked 1 Dec).",
    "since": "2026-12-21"
   }
  ],
