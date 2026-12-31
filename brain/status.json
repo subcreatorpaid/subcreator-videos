@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 08:00",
+ "updated": "2026-12-31 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 29 Dec (runs 52477294792 and 52550829796).",
+   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 30 Dec (runs 52707440749 and 52771769570).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 60+ days running (latest failed run 29 Dec 14:33 UTC). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (30 Dec: only third-party roundups, no verified change to covered programs).",
+   "text": "Gemini scan failed 60+ days running (still no scan 31 Dec). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (31 Dec: only the Aug-2026 YouTube threshold news, already covered; no new change; 30 Dec: only third-party roundups, no verified change to covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -103,7 +103,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Fact refresh due 31 Dec (tomorrow; all streams and programs, last checked 1 Dec).",
+   "text": "Fact refresh due TODAY (31 Dec; all streams and programs, last checked 1 Dec). Sunday task is not pushing, so it runs with the next creator/researcher session.",
    "since": "2026-12-21"
   }
  ],
