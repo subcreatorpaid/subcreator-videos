@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 08:00",
+ "updated": "2027-01-01 08:00",
  "updated_by": "secretary daily run",
  "today": [
   {
@@ -63,7 +63,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Sunday runs 8 Nov - 27 Dec (9 in a row; no 28 Dec plan pushed) could not push to GitHub (repo not in the scheduled task's authorised repositories). The 20 Dec plan was re-applied to week-plan.json by the 21 Dec run from the live dashboard; full scripts live only in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3.",
+   "text": "Sunday runs 8 Nov - 27 Dec (10 in a row counting 28 Dec; no 28 Dec plan pushed) could not push to GitHub (repo not in the scheduled task's authorised repositories). The 20 Dec plan was re-applied to week-plan.json by the 21 Dec run from the live dashboard; full scripts live only in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3.",
    "since": "2026-11-08"
   },
   {
@@ -75,11 +75,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (7 weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 30 Dec (runs 52707440749 and 52771769570).",
+   "text": "Nothing is scheduled after 10 Nov (7+ weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 31 Dec (runs 52927445976 and 52984739604).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 60+ days running (still no scan 31 Dec). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (31 Dec: only the Aug-2026 YouTube threshold news, already covered; no new change; 30 Dec: only third-party roundups, no verified change to covered programs).",
+   "text": "Gemini scan failed 60+ days running (still no scan 1 Jan). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (1 Jan: only the YouTube Partner Programme 2027 changes, already covered; no new change to covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -103,7 +103,7 @@
    "since": "2026-12-01"
   },
   {
-   "text": "Fact refresh due TODAY (31 Dec; all streams and programs, last checked 1 Dec). Sunday task is not pushing, so it runs with the next creator/researcher session.",
+   "text": "Fact refresh OVERDUE since 31 Dec (all streams and programs, last checked 1 Dec). Sunday task is not pushing, so it runs with the next creator/researcher session. Also no 28 Dec week plan; monthly CFO for 1 Jan is due.",
    "since": "2026-12-21"
   }
  ],
