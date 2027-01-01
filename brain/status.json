@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01 08:00",
- "updated_by": "secretary daily run",
+ "updated": "2027-01-01 12:30",
+ "updated_by": "monthly run (money, researcher, strategist, secretary)",
  "today": [
   {
-   "task": "Open the Week of 21 Dec review doc and say 'approve the week' in a Claude session. The week ended yesterday with all 10 posts missed (never approved); saying it lets the creator re-date them to this week (28 Dec - 3 Jan) and starts the new year with posts",
+   "task": "Read the monthly report: December $0 earned (0 posts), followers 3 vs ~7,560 pace. It recommends re-setting the goal and lists 5 money moves; the January plan is in brain/research/2027-01-plan.md",
+   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2027-01-cfo.md",
+   "mins": 5
+  },
+  {
+   "task": "Open the Week of 21 Dec review doc and say 'approve the week' in a Claude session. The creator re-dates the 10 posts to 4-10 Jan so January starts with posts (nothing posted since 10 Nov)",
    "link": "https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3",
    "mins": 15
   },
   {
-   "task": "Fix the Instagram and TikTok bio link: set it to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' (still there on 20 Dec). Needed before tool posts 2, 5, 8. Then reply 'bios fixed'",
+   "task": "Fix the Instagram and TikTok bio link: set it to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' (still there 1 Jan). Then reply 'bios fixed'",
    "link": "https://www.instagram.com/subcreatorpaid/",
-   "mins": 5
-  },
-  {
-   "task": "Fix the Sunday task's GitHub access (9th Sunday in a row it could not push; no new week plan for 28 Dec): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
-   "link": "https://claude.ai",
    "mins": 5
   }
  ],
@@ -35,13 +35,13 @@
    "since": "2026-10-29"
   },
   {
-   "what": "Week of 21 Dec: 10 posts (6 value, 3 tool, 1 proof); all dates (21-27 Dec) have passed unapproved. Approving lets the creator re-date the posts into this week",
+   "what": "Week of 21 Dec: 10 posts (6 value, 3 tool, 1 proof), dates passed unapproved. Approving lets the creator re-date them to 4-10 Jan",
    "say": "approve the week",
    "since": "2026-12-20",
    "link": "https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3"
   },
   {
-   "what": "Kit affiliate: the 15 Dec deadline has passed (in review 64 days). Check subcreatorpaid@gmail.com for the PartnerStack decision; if nothing, beehiiv stays the only newsletter CTA (we proceed that way)",
+   "what": "Kit affiliate: 68 days in review, 15 Dec deadline passed. We now treat it as not approved (beehiiv is the only newsletter CTA) unless you find an approval in subcreatorpaid@gmail.com",
    "say": "Kit approved, link is <your link> / Kit rejected",
    "since": "2026-12-01",
    "link": "https://kit.com/affiliate"
@@ -50,17 +50,29 @@
    "what": "Profiles: set the Instagram and TikTok bio link to https://subcreatorpaid.com/links/ and remove 'Free guide coming soon' from the Instagram bio (the guide is live)",
    "say": "bios fixed",
    "since": "2026-12-01"
+  },
+  {
+   "what": "Goal re-set: 10k IG+TikTok by 23 Jan cannot be met (3 followers, 22 days left, would need ~3,180/week). Suggested: post 10 a week for 4 weeks; first 100 followers + first affiliate click by 31 Jan; new 90-day target in February from real data",
+   "say": "new goal: <your goal> / keep the goal",
+   "since": "2027-01-01",
+   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2027-01-plan.md"
+  },
+  {
+   "what": "Sunday task GitHub access (9+ Sundays could not push): in a new claude.ai chat, ask Claude to add subcreatorpaid/subcreator-videos and recreate the Sunday scheduled task there; also check the Gemini key/model access",
+   "say": "Sunday task fixed",
+   "since": "2026-11-08",
+   "link": "https://claude.ai"
   }
  ],
  "alerts": [
   {
-   "text": "Monthly report (1 Dec): November income $0 (no tool video posted), costs $0 known. Followers IG 2 + TikTok 1 = 3 vs ~4,120 pace; need ~1,320/week now. CFO: brain/research/2026-12-cfo.md, December plan: brain/research/2026-12-plan.md",
-   "since": "2026-12-01",
-   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md"
+   "text": "Monthly report (1 Jan): December income $0 (0 posts), pending $0, costs $0 known. Followers IG 2 + TikTok 1 = 3 (+0) vs ~7,560 pace; 10k by 23 Jan is out of reach (goal re-set in approvals). CFO: brain/research/2027-01-cfo.md, January plan: brain/research/2027-01-plan.md",
+   "since": "2027-01-01",
+   "link": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2027-01-cfo.md"
   },
   {
-   "text": "Facts refreshed 1 Dec: all 16 streams + 15 programs checked on official pages (next due 31 Dec). Changes: Twitch Affiliate 25 followers (was 50), beehiiv plans renamed (Free/Lite/Pro; paid recommendations need a paid plan), Billo pays weekly via Stripe, Kit +10% lifetime after 10 referrals/yr, ElevenLabs 11% on Business plans, Patreon iOS +43% confirmed, TikTok Shop under 5k = pilot.",
-   "since": "2026-12-01"
+   "text": "Fact refresh 1 Jan BLOCKED: web fetches were refused in the unattended run (permission prompt unanswered). Only TikTok Creator Rewards re-read and confirmed (10K followers, 100K views/30 days, 18+). The other 15 streams + 15 programs keep 1 Dec dates and are overdue; re-check in the next live session before any fact goes in a script (order in the January plan).",
+   "since": "2027-01-01"
   },
   {
    "text": "Sunday runs 8 Nov - 27 Dec (10 in a row counting 28 Dec; no 28 Dec plan pushed) could not push to GitHub (repo not in the scheduled task's authorised repositories). The 20 Dec plan was re-applied to week-plan.json by the 21 Dec run from the live dashboard; full scripts live only in the review doc https://claude.ai/artifact/984eWFw6xah75kMbkSGAj3.",
@@ -99,12 +111,8 @@
    "since": "2026-11-01"
   },
   {
-   "text": "vidIQ: connected YouTube channel is 'The History Invoice', not @subcreatorpaid; Instagram/TikTok not connected. Balance 13 Dec: 2,050 credits (2,000 renewable, resets 12 Jan); weekly budget stays 25. Reconnect to get private stats.",
+   "text": "vidIQ: connected YouTube channel is 'The History Invoice', not @subcreatorpaid; Instagram/TikTok not connected. Balance 1 Jan: 1,622 credits (1,222 of 2,000 renewable + 400 add-on, resets 12 Jan); weekly budget stays 25. Reconnect to get private stats.",
    "since": "2026-12-01"
-  },
-  {
-   "text": "Fact refresh OVERDUE since 31 Dec (all streams and programs, last checked 1 Dec). Sunday task is not pushing, so it runs with the next creator/researcher session. Also no 28 Dec week plan; monthly CFO for 1 Jan is due.",
-   "since": "2026-12-21"
   }
  ],
  "pipeline": {
@@ -137,7 +145,7 @@
   },
   {
    "id": "kit",
-   "status": "in review (since 25 Oct, 64 days: check email)",
+   "status": "in review 68 days (treated as not approved)",
    "earns": "50% for 12 months (+10% lifetime after 10 referrals/yr)"
   },
   {
@@ -168,12 +176,12 @@
   ]
  },
  "money": {
-  "month": "2026-11",
+  "month": "2026-12",
   "earned_month_usd": 0,
   "pending_usd": 0,
   "costs_month_usd": 0,
   "earned_total_usd": 0,
-  "report": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2026-12-cfo.md",
-  "note": "November: $0 from all sources (no tool video posted; last post 10 Nov). Costs $0 known; vidIQ (now 150 credits/cycle) and domain price not recorded - owner to confirm. Followers 1 Dec: IG 2, TikTok 1, YouTube 1."
+  "report": "https://github.com/subcreatorpaid/subcreator-videos/blob/main/brain/research/2027-01-cfo.md",
+  "note": "December: $0 from all sources (0 posts; last post 10 Nov). Pending $0. Costs $0 known; vidIQ and domain price not recorded (owner to confirm). Followers 1 Jan: IG 2, TikTok 1."
  }
 }

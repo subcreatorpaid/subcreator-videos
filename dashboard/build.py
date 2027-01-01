@@ -105,7 +105,7 @@ lw_html = (f'<p>{E(lw.get("summary", ""))}</p>' + "".join(f"<li>{E(s)}</li>" for
 num = lambda v, pre="": (f"{pre}{v:,}" if isinstance(v, (int, float)) else '<span class="muted">no data yet</span>')  # noqa: E731
 log_html = "".join(f'<li><span class="when">{E(l.split("|")[0].strip())}</span>{E(" · ".join(x.strip() for x in l.split("|")[1:3]))}</li>' for l in log_lines)
 
-page = f"""<title>Sub-Creator Paid Control Room</title>
+page = f"""<title>Sub-Creator Paid Control Room</title><meta name="claude:search" content="The Sub-Creator Paid control room: a status dashboard showing today's to-dos, the approvals queue, alerts, follower and money numbers, the content pipeline and affiliate links. A one-page business cockpit or status board.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap">
 <style>

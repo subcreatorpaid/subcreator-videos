@@ -1,0 +1,1 @@
+2027-01-01 12:30 | money+researcher+strategist+secretary | monthly run: CFO Dec ($0, 0 posts), Jan 4-week plan + goal-pace check (3 vs ~7,560), learnings tidied (9 rules), fact refresh blocked (web fetch refused; only TikTok Creator Rewards confirmed), status + dashboard updated | owner: read monthly report, approve the week, fix bio links, decide goal re-set
