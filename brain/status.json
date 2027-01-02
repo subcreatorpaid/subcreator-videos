@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 12:30",
- "updated_by": "monthly run (money, researcher, strategist, secretary)",
+ "updated": "2027-01-02 08:00",
+ "updated_by": "secretary daily run",
  "today": [
   {
    "task": "Read the monthly report: December $0 earned (0 posts), followers 3 vs ~7,560 pace. It recommends re-setting the goal and lists 5 money moves; the January plan is in brain/research/2027-01-plan.md",
@@ -87,11 +87,11 @@
    "since": "2026-11-22"
   },
   {
-   "text": "Nothing is scheduled after 10 Nov (7+ weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 31 Dec (runs 52927445976 and 52984739604).",
+   "text": "Nothing is scheduled after 10 Nov (7+ weeks without posts). Week of 21 Dec ended unapproved: all 10 posts missed. Guard passed 1 Jan (runs 53109991397, 53135437187, 53157200801).",
    "since": "2026-11-11"
   },
   {
-   "text": "Gemini scan failed 60+ days running (still no scan 1 Jan). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (1 Jan: only the YouTube Partner Programme 2027 changes, already covered; no new change to covered programs).",
+   "text": "Gemini scan failed 60+ days running (still no scan 2 Jan; workflow failed again 1 Jan). gemini-2.5-flash returns 404; check GEMINI_API_KEY/project access. Daily scan used web search instead (2 Jan: no new change; 1 Jan: only the YouTube Partner Programme 2027 changes, already covered; no new change to covered programs).",
    "since": "2026-10-30"
   },
   {
@@ -162,7 +162,7 @@
  "website": {
   "url": "https://subcreatorpaid.com",
   "health": "ok",
-  "checked": "2026-12-23",
+  "checked": "2027-01-01",
   "pending_comments": 0,
   "subscribers": 1,
   "visits_since_launch": 76

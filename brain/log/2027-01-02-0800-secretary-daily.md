@@ -1,0 +1,1 @@
+2027-01-02 08:00 | secretary | daily run: guard passed (1 Jan, 3 runs), Gemini scan still failing, light scan no new change to covered programs, pipeline unchanged (0 scheduled, no renders since 10 Nov), Kit still unapproved | owner: read monthly report, approve the week, fix bio links
